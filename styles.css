@@ -34,7 +34,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan); outline
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); border-bottom: 1px solid rgba(230,235,242,.8); backdrop-filter: blur(14px); }
 .header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; }
-.brand-mark { width: 42px; height: 42px; display: grid; place-items: center; position: relative; border: 2px solid var(--blue); border-radius: 11px 3px 11px 3px; color: var(--blue); font-size: 15px; font-weight: 800; letter-spacing: -5px; padding-right: 5px; transform: skew(-7deg); }
+.brand-mark { width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; position: relative; border: 2px solid var(--blue); border-radius: 11px 3px 11px 3px; color: var(--blue); font-size: 15px; font-weight: 800; letter-spacing: -2px; padding-right: 2px; transform: skew(-7deg); }
 .brand-mark span:last-child { color: var(--cyan); }
 .brand-name { color: var(--navy); font-size: 19px; font-weight: 800; letter-spacing: .07em; line-height: 1; }
 .brand-name span { display: block; margin-top: 5px; color: var(--blue); font-size: 10px; letter-spacing: .35em; }
